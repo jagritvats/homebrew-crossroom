@@ -1,8 +1,8 @@
 class Crossroom < Formula
   desc "Put your AI agents in one room. Crossroom keeps the recap"
   homepage "https://crossroom.dev"
-  url "https://registry.npmjs.org/crossroom/-/crossroom-0.3.1.tgz"
-  sha256 "48f9207d9b78750858fe77e775002a6666304fc880a862a88f2ddbc631f7ac3d"
+  url "https://registry.npmjs.org/crossroom/-/crossroom-0.4.0.tgz"
+  sha256 "15ef521df19b510f846c6725aae3d11c22041f4288b8cf815740bb62562ba92e"
   license "Apache-2.0"
 
   depends_on "node"
